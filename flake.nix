@@ -20,6 +20,15 @@
       url = "github:numtide/treefmt-nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    mangonix = {
+      url = "github:UnstoppableMango/nix";
+      inputs.nixpkgs.follows = "nixpkgs";
+      inputs.flake-parts.follows = "flake-parts";
+      inputs.treefmt-nix.follows = "treefmt-nix";
+      inputs.gomod2nix.follows = "gomod2nix";
+      inputs.systems.follows = "systems";
+    };
   };
 
   outputs =
@@ -31,6 +40,7 @@
       systems = builtins.filter (s: builtins.match ".*-linux" s != null) (import inputs.systems);
 
       imports = with inputs; [
+        mangonix.flakeModules.ci
         systems.flakeModule or { }
         treefmt-nix.flakeModule
         (import ./nix { inherit version; })
