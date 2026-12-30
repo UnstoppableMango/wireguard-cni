@@ -36,7 +36,7 @@ jobs:
     steps:
       - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
 
-      - uses: unmango/actions/setup-nix@3ec4ed5a6af9c00f6a39e079df488573c77ebda6 # v1.0.1
+      - uses: unmango/actions/setup-nix@6f2dc16a5ad7e9f39b136c6675ea95873e20bb0a # v2.1.1
         with:
           github_access_token: ${{ secrets.GITHUB_TOKEN }}
 
@@ -56,7 +56,7 @@ jobs:
     steps:
       - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
 
-      - uses: unmango/actions/setup-nix@3ec4ed5a6af9c00f6a39e079df488573c77ebda6 # v1.0.1
+      - uses: unmango/actions/setup-nix@6f2dc16a5ad7e9f39b136c6675ea95873e20bb0a # v2.1.1
         with:
           github_access_token: ${{ secrets.GITHUB_TOKEN }}
 
@@ -120,7 +120,7 @@ jobs:
 
       - uses: redhat-actions/podman-install@0b0ebeccb256851665136971d7782ba7180773df # main
 
-      - uses: unmango/actions/setup-nix@3ec4ed5a6af9c00f6a39e079df488573c77ebda6 # v1.0.1
+      - uses: unmango/actions/setup-nix@6f2dc16a5ad7e9f39b136c6675ea95873e20bb0a # v2.1.1
         with:
           github_access_token: ${{ secrets.GITHUB_TOKEN }}
 
@@ -139,7 +139,7 @@ jobs:
     steps:
       - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
 
-      - uses: unmango/actions/setup-nix@3ec4ed5a6af9c00f6a39e079df488573c77ebda6 # v1.0.1
+      - uses: unmango/actions/setup-nix@6f2dc16a5ad7e9f39b136c6675ea95873e20bb0a # v2.1.1
         with:
           github_access_token: ${{ secrets.GITHUB_TOKEN }}
 
@@ -152,7 +152,7 @@ jobs:
     steps:
       - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
 
-      - uses: unmango/actions/setup-nix@3ec4ed5a6af9c00f6a39e079df488573c77ebda6 # v1.0.1
+      - uses: unmango/actions/setup-nix@6f2dc16a5ad7e9f39b136c6675ea95873e20bb0a # v2.1.1
         with:
           github_access_token: ${{ secrets.GITHUB_TOKEN }}
 
@@ -172,7 +172,7 @@ jobs:
       # Install outside of Nix for runner deps
       - uses: redhat-actions/podman-install@0b0ebeccb256851665136971d7782ba7180773df # main
 
-      - uses: unmango/actions/setup-nix@3ec4ed5a6af9c00f6a39e079df488573c77ebda6 # v1.0.1
+      - uses: unmango/actions/setup-nix@6f2dc16a5ad7e9f39b136c6675ea95873e20bb0a # v2.1.1
         with:
           github_access_token: ${{ secrets.GITHUB_TOKEN }}
 
